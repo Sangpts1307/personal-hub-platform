@@ -1,0 +1,35 @@
+# OS & IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Environment & Secrets
+.env
+.env.*
+
+# Java / Maven (backend)
+backend/target/
+backend/data/
+*.db
+*.log
+
+# Node / Vite / React (frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Flutter / Dart (mobile)
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/**/GeneratedPluginRegistrant.*
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/macos/Flutter/ephemeral/
+
+# Go (go-worker)
+go-worker/worker
